@@ -1,12 +1,23 @@
 import { pageTitle } from 'ember-page-title';
-import { WelcomePage } from 'ember-welcome-page';
-
+import SiteHeader from '../components/site-header';
+import HeroSection from '../components/hero-section';
+import AboutSection from '../components/about-section';
+import SkillsSection from '../components/skills-section';
+import ProjectsSection from '../components/projects-section';
+import ContactSection from '../components/contact-section';
+import SiteFooter from '../components/site-footer';
 <template>
-  {{pageTitle "PortfolioShowcase"}}
+  {{pageTitle "John Doe - Full Stack Developer"}}
+
+  <div class="portfolio-container">
+    <SiteHeader />
+    <HeroSection />
+    <AboutSection />
+    <SkillsSection />
+    <ProjectsSection />
+    <ContactSection />
+    <SiteFooter />
+  </div>
 
   {{outlet}}
-
-  {{! The following component displays Ember's default welcome message. }}
-  <WelcomePage @extension="gjs" />
-  {{! Feel free to remove this! }}
 </template>
